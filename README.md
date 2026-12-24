@@ -75,27 +75,19 @@ JSON
 Bitcoin fundamentals
 Command-line tools
 🚀 Getting Started
-
-Clone the repository:
-
+1. Clone the Repository
 bash
-git clone https://github.com/YOUR-USERNAME/bitcoin-python-practice.git
+git clone https://github.com/vasu-repoo/bitcoin-python-practice.git
 
-
-Navigate into the project:
-
+2. Navigate into the Project
 bash
 cd bitcoin-python-practice
 
-
-Check your Python version:
-
+3. Check Python Version
 bash
 python --version
 
-
-Run a Python program:
-
+4. Run a Python Program
 bash
 python filename.py
 
@@ -106,8 +98,8 @@ This repository is part of my preparation for contributing to open-source projec
 Programs of interest:
 
 Summer of Bitcoin
-Google Summer of Code
-Linux Foundation Mentorship
+Google Summer of Code (GSoC)
+Linux Foundation Mentorship (LFX)
 
 My long-term objective is to understand real-world Bitcoin development, explore existing open-source codebases, and eventually contribute meaningful code and documentation.
 
